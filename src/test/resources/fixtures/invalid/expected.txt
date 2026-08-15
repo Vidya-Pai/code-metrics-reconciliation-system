@@ -1,0 +1,12 @@
+Expected Outcome:
+- HTTP 400 Bad Request returned.
+- Error body contains "Validation Error" in the "error" field.
+- Messages include:
+    * "eventId must not be blank"
+    * "sourceId must not be blank"
+    * "filePath must not be blank"
+    * "methodCount must be >= 0"
+    * "commentDensity must not exceed 100"
+    * "complexity must be >= 0"
+    * "timestamp is required"
+- No record saved to the database.

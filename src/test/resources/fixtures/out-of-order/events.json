@@ -1,0 +1,18 @@
+[
+  {
+    "eventId": "ooo-b",
+    "sourceId": "ide-plugin-2",
+    "filePath": "/src/main/java/com/example/PaymentService.java",
+    "metrics": { "methodCount": 8, "commentDensity": 15.0, "complexity": 5 },
+    "timestamp": "2026-08-15T10:00:00Z",
+    "revision": "rev1"
+  },
+  {
+    "eventId": "ooo-a",
+    "sourceId": "ide-plugin-2",
+    "filePath": "/src/main/java/com/example/PaymentService.java",
+    "metrics": { "methodCount": 11, "commentDensity": 25.0, "complexity": 8 },
+    "timestamp": "2026-08-15T10:05:00Z",
+    "revision": "rev2"
+  }
+]

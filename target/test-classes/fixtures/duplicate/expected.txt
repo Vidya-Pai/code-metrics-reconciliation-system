@@ -1,0 +1,5 @@
+Expected Outcome:
+- Only ONE event record persisted (eventId = "dup-001").
+- POST /api/events with the second submission returns HTTP 409 Conflict.
+- Reconciled state unchanged after the second call.
+- No duplicate audit log record created.

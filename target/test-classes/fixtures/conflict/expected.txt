@@ -1,0 +1,5 @@
+Expected Outcome:
+- Event "conf-ci-001" (ci-job-456) wins because CI > IDE by source priority (Rule 1).
+- IDE event has a later timestamp (10:05) but Rule 2 only applies when priorities are equal.
+- Audit log resolutionReason contains "higher priority".
+- Winning metrics: methodCount=12, commentDensity=18.0, complexity=9.

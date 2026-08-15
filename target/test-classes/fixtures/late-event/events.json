@@ -1,0 +1,18 @@
+[
+  {
+    "eventId": "late-new-001",
+    "sourceId": "ide-plugin-3",
+    "filePath": "/src/main/java/com/example/UserService.java",
+    "metrics": { "methodCount": 20, "commentDensity": 40.0, "complexity": 12 },
+    "timestamp": "2026-08-15T10:10:00Z",
+    "revision": "rev9"
+  },
+  {
+    "eventId": "late-old-001",
+    "sourceId": "ide-plugin-3",
+    "filePath": "/src/main/java/com/example/UserService.java",
+    "metrics": { "methodCount": 6, "commentDensity": 10.0, "complexity": 2 },
+    "timestamp": "2026-08-15T09:00:00Z",
+    "revision": "rev1"
+  }
+]

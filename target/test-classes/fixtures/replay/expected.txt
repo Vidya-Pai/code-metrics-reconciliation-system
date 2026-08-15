@@ -1,0 +1,16 @@
+Expected Outcome after POST /api/replay { "filePath": "/src/main/java/com/example/RepoService.java" }:
+
+- All 3 events are retrieved and sorted in canonical order:
+    1. replay-ci-001  (07:00 — earliest timestamp, but CI wins by priority)
+    2. replay-local-001 (08:00)
+    3. replay-ide-001   (09:00)
+
+  Canonical ordering: timestamp ASC, then source priority (ascending), then revision, then eventId.
+  Because ReconciliationEngine uses pairwise comparison, the engine is called 3 times:
+    Round 1: reconcile(null, earliest by canonical order)
+    Round 2: reconcile(round1_winner, next event)
+    Round 3: reconcile(round2_winner, last event)
+
+- Final winner: "replay-ci-001" because CI has the highest source priority (Rule 1 dominates).
+- Replay audit records are tagged with previousEventId = "REPLAY".
+- Replay produces same result regardless of the order the original events were ingested.
