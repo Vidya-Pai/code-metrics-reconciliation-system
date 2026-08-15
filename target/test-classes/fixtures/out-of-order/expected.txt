@@ -1,6 +1,0 @@
-Expected Outcome:
-- Event "ooo-b" arrives first (timestamp=10:00). It becomes the initial winner.
-- Event "ooo-a" arrives second (timestamp=10:05). It has a LATER timestamp and same source.
-- Rule 2 applies (same source, later timestamp) → "ooo-a" wins.
-- Final winning event: "ooo-a" with complexity=8, methodCount=11.
-- Audit reason: "Later timestamp preferred over older event."

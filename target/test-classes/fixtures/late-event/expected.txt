@@ -1,7 +1,0 @@
-Expected Outcome:
-- Event "late-new-001" arrives first (timestamp=10:10). It becomes the winner.
-- Event "late-old-001" arrives later (timestamp=09:00). It is OLDER than the current winner.
-- Rule 2 applies: current winner ("late-new-001") has a later timestamp → it KEEPS winning.
-- Final winning event: "late-new-001" with complexity=12, methodCount=20.
-- The late event is saved to metric_events with status=IGNORED.
-- Audit reason for the late event: "Later timestamp preferred over older event."
